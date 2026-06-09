@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tesla — Electric Cars, Solar & Clean Energy. Experience the future of driving.">
+  <title>Tesla — Electric Cars, Solar & Clean Energy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap"
+    rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body class="bg-white text-gray-900 antialiased">
+  <div id="navbar-placeholder"></div>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="relative h-screen w-full flex flex-col overflow-hidden">
+      <div class="absolute inset-0 z-0">
+        <img src="https://images.unsplash.com/photo-1560958089-b8a1929cea89?q=80&w=2071&auto=format&fit=crop"
+          alt="Tesla Model 3" class="w-full h-full object-cover" loading="eager" />
+        <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-black/75"></div>
+      </div>
+      <div
+        class="relative z-10 flex flex-col items-center justify-center flex-1 text-center px-4 pt-20 text-white hero-content">
+        <p class="text-xs uppercase tracking-[0.4em] text-gray-200 mb-3 font-medium">Tesla</p>
+        <h1 class="text-6xl md:text-8xl font-black tracking-tight mb-3">Model 3</h1>
+        <p class="text-lg md:text-2xl font-light text-gray-200 mb-2">Starting at $38,990</p>
+        <p class="text-sm text-gray-300">358 mi Range &nbsp;·&nbsp; 3.1s 0–60 mph &nbsp;·&nbsp; AWD Dual Motor</p>
+      </div>
+      <div class="relative z-10 flex flex-col sm:flex-row gap-4 justify-center pb-14 px-4 hero-content">
+        <a href="models.html"
+          class="bg-white text-gray-900 font-semibold rounded px-16 py-3 text-sm hover:bg-gray-100 transition-all">Order
+          Now</a>
+        <a href="contact.html"
+          class="bg-white/20 backdrop-blur-sm border border-white/40 text-white font-semibold rounded px-16 py-3 text-sm hover:bg-white/30 transition-all">Demo
+          Drive</a>
+      </div>
+    </section>
+
+    <!-- ===== OUR VEHICLES ===== -->
+    <section class="py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-14 fade-up">
+          <p class="text-xs uppercase tracking-widest text-gray-400 mb-2">Tesla Lineup</p>
+          <h2 class="text-4xl md:text-5xl font-black text-gray-900">Our Vehicles</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 stagger-container">
+
+          <!-- Model S -->
+          <a href="models.html" class="group relative overflow-hidden rounded-2xl stagger-item block">
+            <img src="https://images.unsplash.com/photo-1617704548623-340376564e68?q=80&w=2070&auto=format&fit=crop"
+              alt="Tesla Model S"
+              class="w-full h-72 object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-6 text-white">
+              <p class="text-xs text-gray-300 uppercase tracking-widest mb-1">Tesla</p>
+              <h3 class="text-2xl font-bold mb-1">Model S</h3>
+              <p class="text-sm text-gray-300">396 mi &nbsp;·&nbsp; 1.99s 0–60 &nbsp;·&nbsp; Plaid</p>
+            </div>
+          </a>
+
+          <!-- Model 3 -->
+          <a href="models.html" class="group relative overflow-hidden rounded-2xl stagger-item block">
+            <img src="https://images.unsplash.com/photo-1560958089-b8a1929cea89?q=80&w=2071&auto=format&fit=crop"
+              alt="Tesla Model 3"
+              class="w-full h-72 object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-6 text-white">
+              <p class="text-xs text-gray-300 uppercase tracking-widest mb-1">Tesla</p>
+              <h3 class="text-2xl font-bold mb-1">Model 3</h3>
+              <p class="text-sm text-gray-300">358 mi &nbsp;·&nbsp; 3.1s 0–60 &nbsp;·&nbsp; AWD</p>
+            </div>
+          </a>
+
+          <!-- Model X -->
+          <a href="models.html" class="group relative overflow-hidden rounded-2xl stagger-item block">
+            <img src="https://images.unsplash.com/photo-1619767886558-efdc259cde1a?q=80&w=2070&auto=format&fit=crop"
+              alt="Tesla Model X"
+              class="w-full h-72 object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-6 text-white">
+              <p class="text-xs text-gray-300 uppercase tracking-widest mb-1">Tesla</p>
+              <h3 class="text-2xl font-bold mb-1">Model X</h3>
+              <p class="text-sm text-gray-300">333 mi &nbsp;·&nbsp; 2.5s 0–60 &nbsp;·&nbsp; Plaid</p>
+            </div>
+          </a>
+
+          <!-- Model Y -->
+          <a href="models.html" class="group relative overflow-hidden rounded-2xl stagger-item block">
+            <img
+              src="https://www.livemint.com/lm-img/img/2025/07/15/optimize/TESLA-INDIA--8_1752570996026_1752571013901_1752571023620.JPG"
+              alt="Tesla Model Y"
+              class="w-full h-72 object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-6 text-white">
+              <p class="text-xs text-gray-300 uppercase tracking-widest mb-1">Tesla</p>
+              <h3 class="text-2xl font-bold mb-1">Model Y</h3>
+              <p class="text-sm text-gray-300">330 mi &nbsp;·&nbsp; 76 cu ft cargo &nbsp;·&nbsp; AWD</p>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WHY TESLA ===== -->
+    <section class="py-24 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-14 fade-up">
+          <p class="text-xs uppercase tracking-widest text-gray-400 mb-2">Why Tesla</p>
+          <h2 class="text-4xl md:text-5xl font-black text-gray-900 mb-4">Built Different</h2>
+          <p class="text-gray-500 max-w-2xl mx-auto">Every Tesla is engineered to be the safest, fastest, and most
+            advanced vehicle on the road.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 stagger-container">
+          <div
+            class="p-8 bg-white rounded-2xl border border-gray-200 shadow-sm stagger-item hover:shadow-md transition-all duration-300">
+            <div class="w-14 h-14 mb-6 rounded-full bg-gray-100 flex items-center justify-center">
+              <svg class="h-7 w-7 text-gray-900" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                  d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Longest Range</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">Up to 396 miles on a single charge — farther than any other
+              EV in production.</p>
+          </div>
+          <div
+            class="p-8 bg-white rounded-2xl border border-gray-200 shadow-sm stagger-item hover:shadow-md transition-all duration-300">
+            <div class="w-14 h-14 mb-6 rounded-full bg-gray-100 flex items-center justify-center">
+              <svg class="h-7 w-7 text-gray-900" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                  d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">5-Star Safety</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">Top NHTSA ratings in every category. Rigid body + ultra-low
+              center of gravity.</p>
+          </div>
+          <div
+            class="p-8 bg-white rounded-2xl border border-gray-200 shadow-sm stagger-item hover:shadow-md transition-all duration-300">
+            <div class="w-14 h-14 mb-6 rounded-full bg-gray-100 flex items-center justify-center">
+              <svg class="h-7 w-7 text-gray-900" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                  d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Autopilot</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">Tesla Autopilot steers, accelerates & brakes — making every
+              drive safer and easier.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== INTERIOR CAROUSEL ===== -->
+    <section class="py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-10 fade-up">
+        <p class="text-xs uppercase tracking-widest text-gray-400 mb-2">Tesla Interior</p>
+        <h2 class="text-4xl md:text-5xl font-black text-gray-900 mb-3">Designed Around You</h2>
+        <p class="text-gray-500">A minimalist cabin built to reduce distraction and increase comfort on every drive.</p>
+      </div>
+      <div class="w-full flex overflow-x-auto snap-x snap-mandatory gap-5 px-4 md:px-16 pb-4 no-scrollbar">
+        <div class="flex-none w-[82vw] md:w-[55vw] snap-center rounded-2xl overflow-hidden shadow-md">
+          <img src="https://acko-cms.ackoassets.com/Tesla_Model_Y_2_ffe9b3fe18.webp"
+            class="w-full h-[55vh] object-cover" alt="Tesla Model S Interior" loading="lazy" />
+        </div>
+        <div class="flex-none w-[82vw] md:w-[55vw] snap-center rounded-2xl overflow-hidden shadow-md">
+          <img
+            src="https://stimg.cardekho.com/images/carexteriorimages/930x620/Tesla/Model-S/5252/1752499273852/front-left-side-47.jpg"
+            class="w-full h-[55vh] object-cover" alt="Tesla Model S Side View" loading="lazy" />
+        </div>
+        <div class="flex-none w-[82vw] md:w-[55vw] snap-center rounded-2xl overflow-hidden shadow-md">
+          <img
+            src="https://content.carlelo.com/media/news/which-tesla-cars-will-launch-in-india-heres-what-to-expect.webp"
+            class="w-full h-[55vh] object-cover" alt="Tesla Autopilot Dashboard" loading="lazy" />
+        </div>
+        <div class="flex-none w-[82vw] md:w-[55vw] snap-center rounded-2xl overflow-hidden shadow-md">
+          <img
+            src="https://www.livemint.com/lm-img/img/2025/07/15/optimize/TESLA-INDIA--8_1752570996026_1752571013901_1752571023620.JPG"
+            class="w-full h-[55vh] object-cover" alt="Tesla Model Y" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS PREVIEW ===== -->
+    <section class="py-24 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-14 fade-up">
+          <p class="text-xs uppercase tracking-widest text-gray-400 mb-2">Reviews</p>
+          <h2 class="text-4xl md:text-5xl font-black text-gray-900">Tesla Owners Love It</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 stagger-container">
+          <div class="bg-white rounded-2xl p-8 border border-gray-200 shadow-sm stagger-item">
+            <div class="flex gap-1 mb-4"><span class="text-yellow-500 text-lg">★★★★★</span></div>
+            <p class="text-gray-600 text-lg leading-relaxed mb-6">"The Tesla Model 3 is an extraordinary experience.
+              Autopilot handles my commute, charging at home is effortless, and the performance is simply addictive."
+            </p>
+            <div class="flex items-center gap-3">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=100&auto=format&fit=crop"
+                class="w-11 h-11 rounded-full object-cover" alt="Michael T." />
+              <div>
+                <p class="font-semibold text-sm text-gray-900">Michael T.</p>
+                <p class="text-xs text-gray-400">Tesla Model 3 Owner</p>
+              </div>
+            </div>
+          </div>
+          <div class="bg-white rounded-2xl p-8 border border-gray-200 shadow-sm stagger-item">
+            <div class="flex gap-1 mb-4"><span class="text-yellow-500 text-lg">★★★★★</span></div>
+            <p class="text-gray-600 text-lg leading-relaxed mb-6">"We took our Tesla Model Y on a cross-country road
+              trip. The Supercharger network was seamless and the kids loved every mile. Best family car ever."</p>
+            <div class="flex items-center gap-3">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=100&auto=format&fit=crop"
+                class="w-11 h-11 rounded-full object-cover" alt="Sarah Jenkins" />
+              <div>
+                <p class="font-semibold text-sm text-gray-900">Sarah Jenkins</p>
+                <p class="text-xs text-gray-400">Tesla Model Y Owner</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="text-center mt-10">
+          <a href="testimonials.html" class="btn-primary rounded px-10 py-3 text-sm font-semibold inline-block">View All
+            Stories</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA BANNER ===== -->
+    <section class="relative py-40 flex items-center justify-center overflow-hidden">
+      <div class="absolute inset-0 z-0">
+        <img src="https://images.unsplash.com/photo-1536700503339-1e4b06520771?q=80&w=2070&auto=format&fit=crop"
+          alt="Tesla Supercharger Station" class="w-full h-full object-cover" loading="lazy" />
+        <div class="absolute inset-0 bg-black/65"></div>
+      </div>
+      <div class="relative z-10 text-center max-w-3xl mx-auto px-4 fade-up text-white">
+        <p class="text-xs uppercase tracking-[0.4em] text-gray-300 mb-3">Tesla Experience</p>
+        <h2 class="text-5xl md:text-6xl font-black mb-6">Drive the Future</h2>
+        <p class="text-xl text-gray-300 mb-10 leading-relaxed">Zero emissions. Zero compromise. Schedule your Tesla demo
+          drive today.</p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="contact.html"
+            class="bg-white text-gray-900 font-semibold rounded px-14 py-4 text-base hover:bg-gray-100 transition-all inline-block">Schedule
+            Demo Drive</a>
+          <a href="models.html"
+            class="bg-white/20 backdrop-blur-sm border border-white/40 text-white font-semibold rounded px-14 py-4 text-base hover:bg-white/30 transition-all inline-block">Explore
+            Models</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-placeholder"></div>
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+
+</html>

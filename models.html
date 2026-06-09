@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tesla Models — Model S, 3, X, Y. Compare range, performance and pricing.">
+  <title>Tesla Models — S, 3, X & Y</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body class="bg-white text-gray-900 antialiased">
+  <div id="navbar-placeholder"></div>
+
+  <main>
+
+    <!-- ===== MODEL S ===== -->
+    <section class="relative h-screen w-full flex flex-col overflow-hidden">
+      <div class="absolute inset-0 z-0">
+        <img src="https://images.unsplash.com/photo-1617704548623-340376564e68?q=80&w=2070&auto=format&fit=crop"
+          alt="Tesla Model S Plaid" class="w-full h-full object-cover" loading="eager" />
+        <div class="absolute inset-0 bg-gradient-to-b from-black/55 via-transparent to-black/80"></div>
+      </div>
+      <div class="relative z-10 flex flex-col justify-between h-full px-6 md:px-16 pb-14 pt-28 text-white">
+        <div class="fade-up">
+          <p class="text-xs uppercase tracking-[0.35em] text-gray-300 mb-2">Tesla</p>
+          <h1 class="text-6xl md:text-8xl font-black tracking-tight mb-1">Model S</h1>
+          <p class="text-xl text-gray-300 font-light">Plaid</p>
+        </div>
+        <div class="flex flex-col md:flex-row items-end md:items-center justify-between gap-6 fade-up">
+          <div class="flex flex-wrap gap-6 bg-white/15 backdrop-blur-md p-5 rounded-2xl border border-white/20">
+            <div class="text-center"><p class="text-2xl md:text-3xl font-bold">396<span class="text-base font-light">mi</span></p><p class="text-xs text-gray-300 mt-1">EPA Range</p></div>
+            <div class="w-px bg-white/20 hidden sm:block"></div>
+            <div class="text-center"><p class="text-2xl md:text-3xl font-bold">1.99<span class="text-base font-light">s</span></p><p class="text-xs text-gray-300 mt-1">0–60 mph*</p></div>
+            <div class="w-px bg-white/20 hidden sm:block"></div>
+            <div class="text-center"><p class="text-2xl md:text-3xl font-bold">200<span class="text-base font-light">mph</span></p><p class="text-xs text-gray-300 mt-1">Top Speed</p></div>
+            <div class="w-px bg-white/20 hidden sm:block"></div>
+            <div class="text-center"><p class="text-2xl md:text-3xl font-bold">$74,990</p><p class="text-xs text-gray-300 mt-1">Starting Price</p></div>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-3">
+            <a href="contact.html" class="bg-white text-gray-900 font-semibold rounded px-10 py-3 text-sm text-center hover:bg-gray-100 transition-all">Order Now</a>
+            <a href="features.html" class="bg-white/20 backdrop-blur-sm border border-white/30 text-white font-semibold rounded px-10 py-3 text-sm text-center hover:bg-white/30 transition-all">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MODEL 3 ===== -->
+    <section class="relative h-screen w-full flex flex-col overflow-hidden">
+      <div class="absolute inset-0 z-0">
+        <img src="https://images.unsplash.com/photo-1560958089-b8a1929cea89?q=80&w=2071&auto=format&fit=crop"
+          alt="Tesla Model 3" class="w-full h-full object-cover" loading="lazy" />
+        <div class="absolute inset-0 bg-gradient-to-b from-black/55 via-transparent to-black/80"></div>
+      </div>
+      <div class="relative z-10 flex flex-col justify-between h-full px-6 md:px-16 pb-14 pt-28 text-white">
+        <div class="fade-up">
+          <p class="text-xs uppercase tracking-[0.35em] text-gray-300 mb-2">Tesla</p>
+          <h2 class="text-6xl md:text-8xl font-black tracking-tight mb-1">Model 3</h2>
+          <p class="text-xl text-gray-300 font-light">Built for Safety</p>
+        </div>
+        <div class="flex flex-col md:flex-row items-end md:items-center justify-between gap-6 fade-up">
+          <div class="flex flex-wrap gap-6 bg-white/15 backdrop-blur-md p-5 rounded-2xl border border-white/20">
+            <div class="text-center"><p class="text-2xl md:text-3xl font-bold">358<span class="text-base font-light">mi</span></p><p class="text-xs text-gray-300 mt-1">EPA Range</p></div>
+            <div class="w-px bg-white/20 hidden sm:block"></div>
+            <div class="text-center"><p class="text-2xl md:text-3xl font-bold">3.1<span class="text-base font-light">s</span></p><p class="text-xs text-gray-300 mt-1">0–60 mph</p></div>
+            <div class="w-px bg-white/20 hidden sm:block"></div>
+            <div class="text-center"><p class="text-2xl md:text-3xl font-bold">AWD</p><p class="text-xs text-gray-300 mt-1">Dual Motor</p></div>
+            <div class="w-px bg-white/20 hidden sm:block"></div>
+            <div class="text-center"><p class="text-2xl md:text-3xl font-bold">$38,990</p><p class="text-xs text-gray-300 mt-1">Starting Price</p></div>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-3">
+            <a href="contact.html" class="bg-white text-gray-900 font-semibold rounded px-10 py-3 text-sm text-center hover:bg-gray-100 transition-all">Order Now</a>
+            <a href="features.html" class="bg-white/20 backdrop-blur-sm border border-white/30 text-white font-semibold rounded px-10 py-3 text-sm text-center hover:bg-white/30 transition-all">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MODEL X ===== -->
+    <section class="relative h-screen w-full flex flex-col overflow-hidden">
+      <div class="absolute inset-0 z-0">
+        <img src="https://images.unsplash.com/photo-1619767886558-efdc259cde1a?q=80&w=2070&auto=format&fit=crop"
+          alt="Tesla Model X" class="w-full h-full object-cover" loading="lazy" />
+        <div class="absolute inset-0 bg-gradient-to-b from-black/55 via-transparent to-black/80"></div>
+      </div>
+      <div class="relative z-10 flex flex-col justify-between h-full px-6 md:px-16 pb-14 pt-28 text-white">
+        <div class="fade-up">
+          <p class="text-xs uppercase tracking-[0.35em] text-gray-300 mb-2">Tesla</p>
+          <h2 class="text-6xl md:text-8xl font-black tracking-tight mb-1">Model X</h2>
+          <p class="text-xl text-gray-300 font-light">Plaid — Falcon Wing Doors</p>
+        </div>
+        <div class="flex flex-col md:flex-row items-end md:items-center justify-between gap-6 fade-up">
+          <div class="flex flex-wrap gap-6 bg-white/15 backdrop-blur-md p-5 rounded-2xl border border-white/20">
+            <div class="text-center"><p class="text-2xl md:text-3xl font-bold">333<span class="text-base font-light">mi</span></p><p class="text-xs text-gray-300 mt-1">EPA Range</p></div>
+            <div class="w-px bg-white/20 hidden sm:block"></div>
+            <div class="text-center"><p class="text-2xl md:text-3xl font-bold">2.5<span class="text-base font-light">s</span></p><p class="text-xs text-gray-300 mt-1">0–60 mph*</p></div>
+            <div class="w-px bg-white/20 hidden sm:block"></div>
+            <div class="text-center"><p class="text-2xl md:text-3xl font-bold">7</p><p class="text-xs text-gray-300 mt-1">Seat Capacity</p></div>
+            <div class="w-px bg-white/20 hidden sm:block"></div>
+            <div class="text-center"><p class="text-2xl md:text-3xl font-bold">$79,990</p><p class="text-xs text-gray-300 mt-1">Starting Price</p></div>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-3">
+            <a href="contact.html" class="bg-white text-gray-900 font-semibold rounded px-10 py-3 text-sm text-center hover:bg-gray-100 transition-all">Order Now</a>
+            <a href="features.html" class="bg-white/20 backdrop-blur-sm border border-white/30 text-white font-semibold rounded px-10 py-3 text-sm text-center hover:bg-white/30 transition-all">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MODEL Y ===== -->
+    <section class="relative h-screen w-full flex flex-col overflow-hidden">
+      <div class="absolute inset-0 z-0">
+        <img src="https://images.unsplash.com/photo-1620800055740-4df23351336e?q=80&w=2070&auto=format&fit=crop"
+          alt="Tesla Model Y Interior" class="w-full h-full object-cover" loading="lazy" />
+        <div class="absolute inset-0 bg-gradient-to-b from-black/55 via-transparent to-black/80"></div>
+      </div>
+      <div class="relative z-10 flex flex-col justify-between h-full px-6 md:px-16 pb-14 pt-28 text-white">
+        <div class="fade-up">
+          <p class="text-xs uppercase tracking-[0.35em] text-gray-300 mb-2">Tesla</p>
+          <h2 class="text-6xl md:text-8xl font-black tracking-tight mb-1">Model Y</h2>
+          <p class="text-xl text-gray-300 font-light">The World's Best-Selling EV</p>
+        </div>
+        <div class="flex flex-col md:flex-row items-end md:items-center justify-between gap-6 fade-up">
+          <div class="flex flex-wrap gap-6 bg-white/15 backdrop-blur-md p-5 rounded-2xl border border-white/20">
+            <div class="text-center"><p class="text-2xl md:text-3xl font-bold">330<span class="text-base font-light">mi</span></p><p class="text-xs text-gray-300 mt-1">EPA Range</p></div>
+            <div class="w-px bg-white/20 hidden sm:block"></div>
+            <div class="text-center"><p class="text-2xl md:text-3xl font-bold">76<span class="text-base font-light">ft³</span></p><p class="text-xs text-gray-300 mt-1">Cargo Space</p></div>
+            <div class="w-px bg-white/20 hidden sm:block"></div>
+            <div class="text-center"><p class="text-2xl md:text-3xl font-bold">AWD</p><p class="text-xs text-gray-300 mt-1">Dual Motor</p></div>
+            <div class="w-px bg-white/20 hidden sm:block"></div>
+            <div class="text-center"><p class="text-2xl md:text-3xl font-bold">$42,990</p><p class="text-xs text-gray-300 mt-1">Starting Price</p></div>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-3">
+            <a href="contact.html" class="bg-white text-gray-900 font-semibold rounded px-10 py-3 text-sm text-center hover:bg-gray-100 transition-all">Order Now</a>
+            <a href="features.html" class="bg-white/20 backdrop-blur-sm border border-white/30 text-white font-semibold rounded px-10 py-3 text-sm text-center hover:bg-white/30 transition-all">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Compare CTA ===== -->
+    <section class="py-20 bg-gray-50">
+      <div class="max-w-3xl mx-auto px-4 text-center fade-up">
+        <p class="text-xs uppercase tracking-widest text-gray-400 mb-3">Tesla</p>
+        <h2 class="text-3xl md:text-4xl font-black text-gray-900 mb-4">Not sure which Tesla is right for you?</h2>
+        <p class="text-gray-500 mb-8">Our team is happy to help you find the perfect match. Schedule a no-pressure consultation today.</p>
+        <a href="contact.html" class="btn-primary rounded px-12 py-4 text-sm font-semibold inline-block">Contact Us</a>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-placeholder"></div>
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>

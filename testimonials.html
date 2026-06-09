@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tesla Customer Testimonials — Real stories from Tesla owners.">
+  <title>Tesla Testimonials — Customer Stories</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body class="bg-white text-gray-900 antialiased pt-16">
+  <div id="navbar-placeholder"></div>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+
+    <div class="text-center mb-14 fade-up">
+      <p class="text-xs uppercase tracking-widest text-gray-400 mb-2">Tesla Community</p>
+      <h1 class="text-4xl md:text-6xl font-black text-gray-900 mb-4">Customer Stories</h1>
+      <p class="text-gray-500 max-w-xl mx-auto">Real Tesla owners share their experiences. From daily commutes to cross-country adventures.</p>
+    </div>
+
+    <!-- Carousel -->
+    <div class="relative overflow-hidden w-full fade-up mb-14">
+      <div id="testimonial-slider" class="flex transition-transform duration-500 ease-in-out">
+
+        <!-- Slide 1 -->
+        <div class="w-full flex-shrink-0 px-2">
+          <div class="bg-gray-50 rounded-2xl p-10 max-w-3xl mx-auto border border-gray-200 shadow-sm">
+            <div class="flex gap-1 mb-6"><span class="text-yellow-500 text-xl">★★★★★</span></div>
+            <p class="text-xl md:text-2xl text-gray-700 leading-relaxed italic mb-8">"The Tesla Model 3 changed how I think about driving. Waking up to a full 'tank' every morning, the instant torque, the Autopilot on long drives — I honestly can't imagine going back to a gas car."</p>
+            <div class="flex items-center gap-4">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=200&auto=format&fit=crop"
+                class="w-14 h-14 rounded-full object-cover border-2 border-gray-200" alt="Michael T." />
+              <div>
+                <p class="font-bold text-gray-900">Michael T.</p>
+                <p class="text-sm text-gray-400">Tesla Model 3 Owner · Chicago, IL</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="w-full flex-shrink-0 px-2">
+          <div class="bg-gray-50 rounded-2xl p-10 max-w-3xl mx-auto border border-gray-200 shadow-sm">
+            <div class="flex gap-1 mb-6"><span class="text-yellow-500 text-xl">★★★★★</span></div>
+            <p class="text-xl md:text-2xl text-gray-700 leading-relaxed italic mb-8">"We drove our Tesla Model Y from LA to Seattle. The Supercharger network was flawless — planned right into our navigation — and the rear screen kept the kids entertained the whole way."</p>
+            <div class="flex items-center gap-4">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=200&auto=format&fit=crop"
+                class="w-14 h-14 rounded-full object-cover border-2 border-gray-200" alt="Sarah Jenkins" />
+              <div>
+                <p class="font-bold text-gray-900">Sarah Jenkins</p>
+                <p class="text-sm text-gray-400">Tesla Model Y Owner · Los Angeles, CA</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="w-full flex-shrink-0 px-2">
+          <div class="bg-gray-50 rounded-2xl p-10 max-w-3xl mx-auto border border-gray-200 shadow-sm">
+            <div class="flex gap-1 mb-6"><span class="text-yellow-500 text-xl">★★★★★</span></div>
+            <p class="text-xl md:text-2xl text-gray-700 leading-relaxed italic mb-8">"Model S Plaid is the most exhilarating car I've ever driven. 0-60 in under 2 seconds is hard to describe — you just have to experience it. And it's completely silent."</p>
+            <div class="flex items-center gap-4">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=200&auto=format&fit=crop"
+                class="w-14 h-14 rounded-full object-cover border-2 border-gray-200" alt="James R." />
+              <div>
+                <p class="font-bold text-gray-900">James R.</p>
+                <p class="text-sm text-gray-400">Tesla Model S Owner · New York, NY</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Controls -->
+      <div class="flex justify-center items-center gap-4 mt-8">
+        <button id="prevBtn" class="w-12 h-12 rounded-full bg-gray-100 border border-gray-200 hover:bg-gray-200 flex items-center justify-center transition-colors">
+          <svg class="w-5 h-5 text-gray-700" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+        </button>
+        <div id="dots" class="flex gap-2"></div>
+        <button id="nextBtn" class="w-12 h-12 rounded-full bg-gray-100 border border-gray-200 hover:bg-gray-200 flex items-center justify-center transition-colors">
+          <svg class="w-5 h-5 text-gray-700" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- All Reviews Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 stagger-container mb-14 fade-up">
+      <div class="bg-gray-50 rounded-2xl p-6 border border-gray-200 stagger-item">
+        <div class="flex gap-0.5 mb-3"><span class="text-yellow-500">★★★★★</span></div>
+        <p class="text-gray-600 text-sm leading-relaxed mb-4">"Over-the-air updates keep making my car better. It literally drives better than when I bought it."</p>
+        <p class="font-semibold text-sm text-gray-900">Emily K. — Model 3 Owner</p>
+      </div>
+      <div class="bg-gray-50 rounded-2xl p-6 border border-gray-200 stagger-item">
+        <div class="flex gap-0.5 mb-3"><span class="text-yellow-500">★★★★★</span></div>
+        <p class="text-gray-600 text-sm leading-relaxed mb-4">"The Falcon Wing doors on my Model X get compliments everywhere I go. Absolute head-turner."</p>
+        <p class="font-semibold text-sm text-gray-900">David W. — Model X Owner</p>
+      </div>
+      <div class="bg-gray-50 rounded-2xl p-6 border border-gray-200 stagger-item">
+        <div class="flex gap-0.5 mb-3"><span class="text-yellow-500">★★★★★</span></div>
+        <p class="text-gray-600 text-sm leading-relaxed mb-4">"I was hesitant about the learning curve. After one week I was totally converted — couldn't be simpler."</p>
+        <p class="font-semibold text-sm text-gray-900">Priya S. — Model Y Owner</p>
+      </div>
+    </div>
+
+    <div class="text-center">
+      <a href="contact.html" class="btn-primary rounded px-12 py-4 text-sm font-semibold inline-block">Schedule Your Demo Drive</a>
+    </div>
+
+  </main>
+
+  <div id="footer-placeholder"></div>
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const slider = document.getElementById('testimonial-slider');
+      const dotsContainer = document.getElementById('dots');
+      const total = 3;
+      let current = 0;
+
+      // Create dots
+      const dots = [];
+      for (let i = 0; i < total; i++) {
+        const dot = document.createElement('button');
+        dot.className = `w-2 h-2 rounded-full transition-all duration-300 ${i === 0 ? 'bg-gray-900 w-6' : 'bg-gray-300'}`;
+        dot.addEventListener('click', () => goTo(i));
+        dotsContainer.appendChild(dot);
+        dots.push(dot);
+      }
+
+      function goTo(idx) {
+        current = (idx + total) % total;
+        slider.style.transform = `translateX(-${current * 100}%)`;
+        dots.forEach((d, i) => {
+          d.className = `h-2 rounded-full transition-all duration-300 ${i === current ? 'bg-gray-900 w-6' : 'bg-gray-300 w-2'}`;
+        });
+      }
+
+      document.getElementById('nextBtn').addEventListener('click', () => goTo(current + 1));
+      document.getElementById('prevBtn').addEventListener('click', () => goTo(current - 1));
+      setInterval(() => goTo(current + 1), 6000);
+    });
+  </script>
+</body>
+</html>

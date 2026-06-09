@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tesla Gallery — Explore our electric vehicles from every angle.">
+  <title>Tesla Gallery</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body class="bg-white text-gray-900 antialiased pt-16">
+  <div id="navbar-placeholder"></div>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+    <div class="mb-12 fade-up">
+      <p class="text-xs uppercase tracking-widest text-gray-400 mb-2">Tesla</p>
+      <h1 class="text-4xl md:text-6xl font-black text-gray-900 mb-3">Gallery</h1>
+      <p class="text-gray-500">Explore our vehicles from every angle. Click any photo to preview.</p>
+    </div>
+
+    <!-- Gallery Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+
+      <div class="overflow-hidden rounded-2xl cursor-pointer group fade-up shadow-sm" onclick="openLightbox(this)">
+        <img src="https://images.unsplash.com/photo-1560958089-b8a1929cea89?q=80&w=2071&auto=format&fit=crop"
+          class="w-full h-64 object-cover transform transition-transform duration-700 group-hover:scale-110" alt="Tesla Model 3 Red" loading="lazy" />
+      </div>
+
+      <div class="overflow-hidden rounded-2xl cursor-pointer group fade-up shadow-sm" onclick="openLightbox(this)">
+        <img src="https://images.unsplash.com/photo-1617704548623-340376564e68?q=80&w=2070&auto=format&fit=crop"
+          class="w-full h-64 object-cover transform transition-transform duration-700 group-hover:scale-110" alt="Tesla Model S Top" loading="lazy" />
+      </div>
+
+      <div class="overflow-hidden rounded-2xl cursor-pointer group fade-up md:col-span-2 md:row-span-2 shadow-sm" onclick="openLightbox(this)">
+        <img src="https://images.unsplash.com/photo-1561580125-028ea3bd82ba?q=80&w=2070&auto=format&fit=crop"
+          class="w-full h-full min-h-[16rem] object-cover transform transition-transform duration-700 group-hover:scale-110" alt="Tesla Interior" loading="lazy" />
+      </div>
+
+      <div class="overflow-hidden rounded-2xl cursor-pointer group fade-up shadow-sm" onclick="openLightbox(this)">
+        <img src="https://images.unsplash.com/photo-1620800055740-4df23351336e?q=80&w=2070&auto=format&fit=crop"
+          class="w-full h-64 object-cover transform transition-transform duration-700 group-hover:scale-110" alt="Tesla Center Console" loading="lazy" />
+      </div>
+
+      <div class="overflow-hidden rounded-2xl cursor-pointer group fade-up shadow-sm" onclick="openLightbox(this)">
+        <img src="https://images.unsplash.com/photo-1601362840469-51e4d8d58785?q=80&w=2070&auto=format&fit=crop"
+          class="w-full h-64 object-cover transform transition-transform duration-700 group-hover:scale-110" alt="Tesla Steering Wheel" loading="lazy" />
+      </div>
+
+      <div class="overflow-hidden rounded-2xl cursor-pointer group fade-up md:col-span-3 shadow-sm" onclick="openLightbox(this)">
+        <img src="https://images.unsplash.com/photo-1536700503339-1e4b06520771?q=80&w=2070&auto=format&fit=crop"
+          class="w-full h-96 object-cover transform transition-transform duration-700 group-hover:scale-110" alt="Tesla Supercharger" loading="lazy" />
+      </div>
+
+      <div class="overflow-hidden rounded-2xl cursor-pointer group fade-up shadow-sm" onclick="openLightbox(this)">
+        <img src="https://images.unsplash.com/photo-1619767886558-efdc259cde1a?q=80&w=2070&auto=format&fit=crop"
+          class="w-full h-64 object-cover transform transition-transform duration-700 group-hover:scale-110" alt="Tesla Model Y" loading="lazy" />
+      </div>
+
+      <div class="overflow-hidden rounded-2xl cursor-pointer group fade-up shadow-sm" onclick="openLightbox(this)">
+        <img src="https://images.unsplash.com/photo-1618847849487-14bf5be04543?q=80&w=2070&auto=format&fit=crop"
+          class="w-full h-64 object-cover transform transition-transform duration-700 group-hover:scale-110" alt="Tesla Autopilot Screen" loading="lazy" />
+      </div>
+
+      <div class="overflow-hidden rounded-2xl cursor-pointer group fade-up shadow-sm" onclick="openLightbox(this)">
+        <img src="https://images.unsplash.com/photo-1596773177699-012b186b5b5c?q=80&w=2070&auto=format&fit=crop"
+          class="w-full h-64 object-cover transform transition-transform duration-700 group-hover:scale-110" alt="Tesla Battery" loading="lazy" />
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox justify-center items-center" onclick="closeLightbox()">
+    <span class="absolute top-6 right-8 text-white text-4xl cursor-pointer hover:text-gray-300 transition-colors select-none">&times;</span>
+    <img id="lightbox-img" src="" class="max-h-[90vh] max-w-[90vw] object-contain rounded-xl shadow-2xl" alt="Preview" />
+  </div>
+
+  <div id="footer-placeholder"></div>
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+  <script>
+    function openLightbox(el) {
+      const img = el.querySelector('img');
+      document.getElementById('lightbox-img').src = img.src;
+      document.getElementById('lightbox').classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('active');
+      document.body.style.overflow = 'auto';
+    }
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+  </script>
+</body>
+</html>

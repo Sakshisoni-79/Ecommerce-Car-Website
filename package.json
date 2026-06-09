@@ -1,0 +1,9 @@
+{
+  "name": "tesla-web-static",
+  "version": "1.0.0",
+  "description": "Tesla Website",
+  "scripts": {
+    "start": "npx serve -l 3000"
+  },
+  "dependencies": {}
+}
